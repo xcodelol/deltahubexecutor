@@ -6,7 +6,7 @@ const app = express();
 app.set("trust proxy", 1);
 
 // --- CONFIG ---
-const WEBHOOK_LOGS = "https://discord.com/api/webhooks/1577482803308929044/rkLru8pP3nJi9FiHlaJfWy3qq3tQ8yWE_sJ2A8xzOjQTpDjFwlAaf8hFTFU2rqhcD6Tk;
+const WEBHOOK_LOGS = "https://discord.com/api/webhooks/1577482803308929044/rkLru8pP3nJi9FiHlaJfWy3qq3tQ8yWE_sJ2A8xzOjQTpDjFwlAaf8hFTFU2rqhcD6Tk";
 const WEBHOOK_REGAB = "https://discord.com/api/webhooks/1577482970829291611/snWGHOIbp2N-WRD7tzJji6Zj1gM-dh5PA1LG5PPuaeVfqFXvvAlXqeCDDsdR7YlcKEIQ";
 
 // --- LOGGER ---
