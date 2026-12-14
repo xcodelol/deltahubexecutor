@@ -1,4 +1,4 @@
-// language: JavaScript, file: server.js, runtime: Node 18+
+/ language: JavaScript, file: server.js, runtime: Node 18+
 const express = require("express");
 const path = require("path");
 
